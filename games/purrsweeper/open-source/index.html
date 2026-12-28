@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Purrsweeper — Open-source notices · Crom Forge</title>
+<meta name="description" content="The open-source software in Purrsweeper, what each part is used for, and its licences.">
+<link rel="canonical" href="https://cromforge.dev/games/purrsweeper/open-source/">
+<link rel="icon" href="/games/purrsweeper/img/icon.png">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body class="purr">
+<header>
+<a class="brand" href="/"><img src="/assets/logo-light.svg" width="859" height="200" alt="Crom Forge"></a>
+<nav><a href="/#games">Games</a><a href="mailto:support@cromforge.dev">Contact</a></nav>
+</header>
+<main class="policy">
+<section>
+<h1>Purrsweeper — Open-source notices</h1>
+<p>Purrsweeper includes software made by others. Thank you to everyone who wrote it. Here is what the game uses each part for.</p>
+<p><a href="android.txt">All notices and licences, Android</a> <span class="muted">(text, 1.2 MB)</span></p>
+<p>What data the game uses is in the <a href="/games/purrsweeper/privacy/">privacy policy</a>.</p>
+<h3>The game itself</h3>
+<p>Runs the game: graphics, sound, touch and everything on screen.</p>
+<ul><li>Unity engine <span class=muted>(the game engine)</span></li><li>Liberation Sans (Unity&#x27;s built-in font) <span class=muted>(Unity puts this font in every game)</span></li><li>Burst <span class=muted>(fast calculations inside Unity&#x27;s graphics packages)</span></li><li>Unity 2D Common <span class=muted>(comes with Unity&#x27;s importer for our picture files)</span></li><li>Unity Render Pipelines Core <span class=muted>(Unity&#x27;s graphics)</span></li><li>Unity Universal Render Pipeline <span class=muted>(Unity&#x27;s graphics)</span></li></ul>
+<h3>Smooth motion</h3>
+<p>Shows the frames at an even pace.</p>
+<ul><li>libc++ <span class=muted>(the C++ base that this part needs)</span></li><li>androidx.games:games-frame-pacing <span class=muted>(Google&#x27;s frame pacing library)</span></li></ul>
+<h3>Ads</h3>
+<p>Loads and shows the ads between levels and the reward ads you can choose to watch.</p>
+<ul><li>com.google.android.gms:play-services-ads <span class=muted>(Google&#x27;s ads library)</span></li><li>googlemobileads-unity <span class=muted>(Google&#x27;s ads plugin for Unity)</span></li><li>androidx.constraintlayout:constraintlayout <span class=muted>(asked for by Google&#x27;s ads plugin)</span></li></ul>
+<details><summary>17 smaller parts that come with it</summary><ul><li>androidx.appcompat:appcompat</li><li>androidx.appcompat:appcompat-resources</li><li>androidx.browser:browser</li><li>androidx.constraintlayout:constraintlayout-core</li><li>androidx.cursoradapter:cursoradapter</li><li>androidx.drawerlayout:drawerlayout</li><li>androidx.room:room-common</li><li>androidx.room:room-runtime</li><li>androidx.sqlite:sqlite</li><li>androidx.sqlite:sqlite-framework</li><li>androidx.vectordrawable:vectordrawable</li><li>androidx.vectordrawable:vectordrawable-animated</li><li>androidx.webkit:webkit</li><li>androidx.work:work-runtime</li><li>com.google.android.gms:play-services-ads-api</li><li>com.google.android.gms:play-services-appset</li><li>com.google.android.play:hsdp</li></ul></details>
+<h3>Ad consent</h3>
+<p>Shows Google&#x27;s consent message and keeps your choice.</p>
+<ul><li>com.google.android.ump:user-messaging-platform <span class=muted>(Google&#x27;s consent library)</span></li></ul>
+<h3>Age protection for ads</h3>
+<p>Where the law requires it, asks Google Play for an age range, so that minors get protected ads.</p>
+<ul><li>com.google.android.play:age-signals <span class=muted>(Google Play&#x27;s age range library)</span></li></ul>
+<h3>Purchases</h3>
+<p>Buys and restores purchases through Google Play.</p>
+<ul><li>Newtonsoft.Json <span class=muted>(comes with Unity Purchasing)</span></li><li>Unity Purchasing <span class=muted>(Unity&#x27;s part for buying in the store)</span></li><li>MiniJSON <span class=muted>(comes with Unity Purchasing; Firebase has a copy too)</span></li><li>com.android.billingclient:billing <span class=muted>(Google Play&#x27;s purchase library; it brings a location library along, but the game never asks for your location)</span></li></ul>
+<details><summary>2 smaller parts that come with it</summary><ul><li>com.google.android.gms:play-services-location</li><li>com.google.android.gms:play-services-places-placereport</li></ul></details>
+<h3>Game statistics</h3>
+<p>Measures how the game is played, so we can balance it.</p>
+<ul><li>com.google.firebase:firebase-analytics <span class=muted>(Google Analytics for Firebase)</span></li><li>com.google.firebase:firebase-analytics-unity <span class=muted>(the same, for Unity)</span></li></ul>
+<details><summary>14 smaller parts that come with it</summary><ul><li>androidx.documentfile:documentfile</li><li>androidx.legacy:legacy-support-core-utils</li><li>androidx.localbroadcastmanager:localbroadcastmanager</li><li>androidx.print:print</li><li>com.google.android.gms:play-services-measurement</li><li>com.google.android.gms:play-services-measurement-api</li><li>com.google.android.gms:play-services-measurement-impl</li><li>com.google.android.gms:play-services-measurement-sdk</li><li>com.google.android.gms:play-services-stats</li><li>com.google.code.findbugs:jsr305</li><li>com.google.guava:failureaccess</li><li>com.google.guava:guava</li><li>com.google.j2objc:j2objc-annotations</li><li>org.checkerframework:checker-qual</li></ul></details>
+<h3>Install source</h3>
+<p>Tells us which link or ad led to the install.</p>
+<ul><li>com.android.installreferrer:installreferrer <span class=muted>(Google Play&#x27;s install source library)</span></li></ul>
+<h3>Crash reports</h3>
+<p>Sends us a report when the game crashes, so we can fix it.</p>
+<ul><li>com.google.firebase:firebase-crashlytics-ndk <span class=muted>(Google&#x27;s crash reports)</span></li><li>com.google.firebase:firebase-crashlytics-unity <span class=muted>(the same, for Unity)</span></li></ul>
+<details><summary>9 smaller parts that come with it</summary><ul><li>com.google.firebase:firebase-config-interop</li><li>com.google.firebase:firebase-crashlytics</li><li>com.google.firebase:firebase-datatransport</li><li>com.google.firebase:firebase-sessions</li><li>org.jetbrains.kotlinx:kotlinx-serialization-bom</li><li>org.jetbrains.kotlinx:kotlinx-serialization-core</li><li>org.jetbrains.kotlinx:kotlinx-serialization-core-jvm</li><li>org.jetbrains.kotlinx:kotlinx-serialization-json</li><li>org.jetbrains.kotlinx:kotlinx-serialization-json-jvm</li></ul></details>
+<h3>Statistics and crash reports</h3>
+<p>The base that both of them need.</p>
+<ul><li>Firebase C++ SDK <span class=muted>(Google&#x27;s Firebase for games)</span></li><li>com.google.firebase:firebase-app-unity <span class=muted>(Firebase for Unity)</span></li></ul>
+<h3>Google Play Games</h3>
+<p>Sign-in, achievements, leaderboards, the cloud save and friends on the map.</p>
+<ul><li>com.google.android.gms:play-services-games-v2 <span class=muted>(Google&#x27;s Play Games library)</span></li><li>gpgs-plugin-support <span class=muted>(Google&#x27;s Play Games plugin for Unity)</span></li></ul>
+<h3>Rating</h3>
+<p>Opens Google Play&#x27;s own rating card.</p>
+<ul><li>com.google.android.play:review <span class=muted>(Google Play&#x27;s rating library)</span></li></ul>
+<h3>Used by several of these</h3>
+<p>Building blocks that more than one of the parts above needs.</p>
+<details><summary>78 smaller parts</summary><ul><li>androidx.activity:activity</li><li>androidx.annotation:annotation</li><li>androidx.annotation:annotation-experimental</li><li>androidx.annotation:annotation-jvm</li><li>androidx.arch.core:core-common</li><li>androidx.arch.core:core-runtime</li><li>androidx.collection:collection</li><li>androidx.collection:collection-jvm</li><li>androidx.concurrent:concurrent-futures</li><li>androidx.core:core</li><li>androidx.core:core-ktx</li><li>androidx.customview:customview</li><li>androidx.datastore:datastore</li><li>androidx.datastore:datastore-android</li><li>androidx.datastore:datastore-core</li><li>androidx.datastore:datastore-core-android</li><li>androidx.datastore:datastore-core-okio</li><li>androidx.datastore:datastore-core-okio-jvm</li><li>androidx.datastore:datastore-preferences</li><li>androidx.datastore:datastore-preferences-android</li><li>androidx.datastore:datastore-preferences-core</li><li>androidx.datastore:datastore-preferences-core-android</li><li>androidx.datastore:datastore-preferences-external-protobuf</li><li>androidx.datastore:datastore-preferences-proto</li><li>androidx.fragment:fragment</li><li>androidx.interpolator:interpolator</li><li>androidx.lifecycle:lifecycle-common</li><li>androidx.lifecycle:lifecycle-livedata</li><li>androidx.lifecycle:lifecycle-livedata-core</li><li>androidx.lifecycle:lifecycle-process</li><li>androidx.lifecycle:lifecycle-runtime</li><li>androidx.lifecycle:lifecycle-service</li><li>androidx.lifecycle:lifecycle-viewmodel</li><li>androidx.lifecycle:lifecycle-viewmodel-savedstate</li><li>androidx.loader:loader</li><li>androidx.privacysandbox.ads:ads-adservices</li><li>androidx.privacysandbox.ads:ads-adservices-java</li><li>androidx.profileinstaller:profileinstaller</li><li>androidx.savedstate:savedstate</li><li>androidx.startup:startup-runtime</li><li>androidx.tracing:tracing</li><li>androidx.versionedparcelable:versionedparcelable</li><li>androidx.viewpager:viewpager</li><li>com.google.android.datatransport:transport-api</li><li>com.google.android.datatransport:transport-backend-cct</li><li>com.google.android.datatransport:transport-runtime</li><li>com.google.android.gms:play-services-ads-identifier</li><li>com.google.android.gms:play-services-base</li><li>com.google.android.gms:play-services-basement</li><li>com.google.android.gms:play-services-measurement-base</li><li>com.google.android.gms:play-services-measurement-sdk-api</li><li>com.google.android.gms:play-services-tasks</li><li>com.google.android.play:core-common</li><li>com.google.errorprone:error_prone_annotations</li><li>com.google.firebase:firebase-annotations</li><li>com.google.firebase:firebase-common</li><li>com.google.firebase:firebase-components</li><li>com.google.firebase:firebase-encoders</li><li>com.google.firebase:firebase-encoders-json</li><li>com.google.firebase:firebase-encoders-proto</li><li>com.google.firebase:firebase-installations</li><li>com.google.firebase:firebase-installations-interop</li><li>com.google.firebase:firebase-measurement-connector</li><li>com.google.guava:listenablefuture</li><li>com.squareup.okio:okio</li><li>com.squareup.okio:okio-jvm</li><li>javax.inject:javax.inject</li><li>org.jetbrains.kotlin:kotlin-android-extensions-runtime</li><li>org.jetbrains.kotlin:kotlin-parcelize-runtime</li><li>org.jetbrains.kotlin:kotlin-stdlib</li><li>org.jetbrains.kotlin:kotlin-stdlib-jdk7</li><li>org.jetbrains.kotlin:kotlin-stdlib-jdk8</li><li>org.jetbrains.kotlinx:kotlinx-coroutines-android</li><li>org.jetbrains.kotlinx:kotlinx-coroutines-bom</li><li>org.jetbrains.kotlinx:kotlinx-coroutines-core</li><li>org.jetbrains.kotlinx:kotlinx-coroutines-core-jvm</li><li>org.jetbrains.kotlinx:kotlinx-coroutines-play-services</li><li>org.jetbrains:annotations</li></ul></details>
+</section>
+</main>
+<footer><a href="/games/purrsweeper/">Purrsweeper</a> <a href="/games/purrsweeper/privacy/">Privacy policy</a> <a href="mailto:support@cromforge.dev">Support</a><br>© 2026 Crom Forge</footer>
+</body>
+</html>
